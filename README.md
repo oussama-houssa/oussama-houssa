@@ -1,7 +1,6 @@
 <div align="center">
 
-![banner](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:2E9EF7&height=200&section=header&text=Oussama+Houssa&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Ing%C3%A9nieur+T%C3%A9l%C3%A9coms+%26+R%C3%A9seaux+%7C+Cybers%C3%A9curit%C3%A9+et+Cloud&descAlignY=60&descColor=ffffff)
-
+![banner](https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:2E9EF7&height=200&section=header&text=Oussama+Houssa&fontSize=50&fontColor=ffffff)
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Securing+networks+and+systems%2C+one+step+at+a+time;Linux+%7C+Docker+%7C+Grafana+%7C+Oracle;R%C3%A9seaux+%7C+S%C3%A9curit%C3%A9+%7C+DevOps+%7C+Cloud" alt="Typing SVG" />
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=oussama-houssa.oussama-houssa)
