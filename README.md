@@ -25,7 +25,7 @@ experience:
   - Stage de fin d'études @ DSI, Département de culture, MJCC     (05/2025, Rabat)
   - Stage d'initiation    @ DIM, Ministère de la Santé et de la Protection Sociale (07/2024, Rabat)
 
-status   : 🟢 À la recherche d'un stage / poste en Réseaux, Cybersécurité, DevOps & Cloud
+status   : 🟢 🎓 Étudiant ingénieur en Télécoms & Réseaux · Passionné de DevOps & Cloud
 ```
 
 ---
